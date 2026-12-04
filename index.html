@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>CINE ALL PLAY — Escolha seu plano</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      background: #080808;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      position: relative;
+      isolation: isolate;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(rgba(0,0,0,.66), rgba(0,0,0,.78)),
+        url("catalogo-cine-all-play.png") center center / cover no-repeat;
+      transform: scale(1.02);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(ellipse at center, transparent 5%, rgba(0,0,0,.42) 100%);
+      pointer-events: none;
+    }
+    .content {
+      width: min(100%, 460px);
+      text-align: center;
+      padding: 30px 24px;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 20px;
+      background: rgba(0,0,0,.70);
+      box-shadow: 0 18px 60px rgba(0,0,0,.55);
+      backdrop-filter: blur(5px);
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: #f3c85a;
+      font-size: clamp(25px, 6vw, 36px);
+      letter-spacing: 1.5px;
+      text-shadow: 0 2px 15px #000;
+    }
+    .subtitle {
+      margin: 0 0 25px;
+      color: #eee;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .plans { display: grid; gap: 14px; }
+    .plan {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      padding: 15px 20px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #25c65b, #11963d);
+      border: 1px solid #61f18c;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: .3px;
+      box-shadow: 0 5px 18px rgba(0,180,65,.28);
+      transition: transform .15s ease, filter .15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .plan:active { transform: scale(.98); filter: brightness(1.12); }
+    .note { margin: 18px 0 0; color: #c8c8c8; font-size: 12px; }
+    @media (max-width: 480px) {
+      body { padding: 14px; }
+      .content { padding: 25px 18px; }
+      .subtitle { margin-bottom: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="content">
+    <h1>CINE ALL PLAY</h1>
+    <p class="subtitle">Escolha o plano desejado para continuar.</p>
+    <nav class="plans" aria-label="Planos">
+      <a class="plan" href="https://mpago.la/13mXkGk" target="_blank" rel="noopener noreferrer">PLANO MENSAL</a>
+      <a class="plan" href="https://mpago.la/1pM4FGU" target="_blank" rel="noopener noreferrer">PLANO ANUAL</a>
+    </nav>
+    <p class="note">Pagamento seguro pelo Mercado Pago.</p>
+  </main>
+</body>
+</html>
